@@ -25,53 +25,27 @@
   
 ![20230714171458](https://github.com/user-attachments/assets/24a3bb0e-540b-4fbf-bb7b-b32bf331dd13)
 
-   
-  
-  
-  
 　Ubuntuを選択  
   
-   
-  
-  
 ![20230714171547](https://github.com/user-attachments/assets/c790cdba-099e-4858-b4c3-df03e0815421)
-
   
 Ubuntu、permissionOK、メディアアクセス許可、Minimal、Terminalの選択でセットアップが始まります。インストールが完了すると、以下のようなメッセージが出ます。  
   
-  
 ![20230714171801](https://github.com/user-attachments/assets/48372460-28ff-437c-af5f-9410279126cb)
 
-  
 ## ３．rfriends3のインストール  
 rfriends3,lighttpdのインストールを行います。  
   
-   
-  
-　以下の a) または b) の方法を実施してください。将来は b) に移行しますが、現在は a) のほうが安定しています。  
-  
-   
-  
-a) 従来のやり方  
-  
-$ cd ~/  
-$ wget http://rfriends.s1009.xrea.com/userland.sh  
-$ sh userland.sh  
-  
-IP address : XXX.XXX.XXX.XXX  
-   
-  
-b) githubを経由したやり方  
-  
+```
 $ cd ~/  
 $ pkg install git -y  
+$ rm -rf rfriends_userland  
 $ git clone https://github.com/rfriends/rfriends_userland.git  
 $ cd rfriends_userland  
-$ sh rfriends3_userland.sh   
+$ sh rfriends_userland.sh   
   
 IP address : XXX.XXX.XXX.XXX  
-   
-  
+```  
 　これでrfriends3のインストールは完了です。実行の最後にIP addressが表示されます。  
   
 ## ４．rfriends3の実行  
@@ -82,16 +56,12 @@ xxx.xxx.xxx.xxx:8000
 以下のような画面が出たら成功です。お気に入りに入れておくと便利です。  
   
 ![20240227025019](https://github.com/user-attachments/assets/8967278c-360c-4d3f-845f-c6f7e105f324)
-
-  
   
 同一Wifi-lanに接続された他端末からもアクセス可能です。  
   
 「ヘルプ」「システム更新」でシステムを最新にしてください。  
-  
    
-  
-試しに、ラジコ-番組聴取-「好きな番組」-聴取-?  
+試しに、ラジコ-番組聴取-「好きな番組」-聴取-  
   
 と選択するとラジコが聞けます。  
   
