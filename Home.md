@@ -1,7 +1,6 @@
 ## rfriends3のインストール手順 (UserLAnd編)  
   
-　rfriends2はCUIベースでしたが、rfriends3はWEBベースで操作が簡単になっています。  
-今回はandroidのUserLAnd版です。非常に簡単ですのでぜひ’試してみてください。  
+androidのUserLAnd版です。非常に簡単ですのでぜひ’試してみてください。  
   
   
 初 版　2023/07/14  
